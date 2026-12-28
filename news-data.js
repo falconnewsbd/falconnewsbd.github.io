@@ -1,4 +1,5 @@
 window.FALCON_LATEST_HEADLINES = [
+  { title: "কালনা সেতু এলাকায় সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭", url: "news-kalna-bridge-clash-2026-12-28.html" },
   { title: "ভারতীয় হাইকমিশনে তালা ও দীনেশ ত্রিবেদিকে গৃহবন্দি করার দাবি সারজিসের", url: "news-sarjis-indian-high-commission-2026-12-28.html" },
   { title: "শূন্যরেখায় পাঁচ মিনিট, বাংলাদেশ ইমিগ্রেশনের দিকে এগোননি শেখ হাসিনা", url: "news-hasina-zero-line-2026-12-28.html" },
   { title: "গুঁড়িয়ে দেওয়া হচ্ছে কার্যক্রম নিষিদ্ধ আ.লীগের কেন্দ্রীয় কার্যালয়", url: "news-al-central-office-2026-12-28.html" },
