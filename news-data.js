@@ -1,4 +1,5 @@
 window.FALCON_LATEST_HEADLINES = [
+  { title: "ফাঁসির ভয়ে পালিয়েছেন শেখ হাসিনা, নেতাকর্মীদের বিষ খাওয়া শুরু হবে", url: "news-rashed-hasina-fansi-2026-12-28.html" },
   { title: "টেকনাফে বিএনপি অফিসে আগুন, তাঁতীদল সভাপতিকে গুলি করে হত্যা", url: "news-teknaf-bnp-office-fire-2026-12-28.html" },
   { title: "কালনা সেতু এলাকায় সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭", url: "news-kalna-bridge-clash-2026-12-28.html" },
   { title: "ভারতীয় হাইকমিশনে তালা ও দীনেশ ত্রিবেদিকে গৃহবন্দি করার দাবি সারজিসের", url: "news-sarjis-indian-high-commission-2026-12-28.html" },
