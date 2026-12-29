@@ -1,4 +1,9 @@
 window.FALCON_LATEST_HEADLINES = [
+  { title: "আজ টানা ১২ ঘণ্টা গ্যাস থাকবে না যেসব এলাকায়", url: "news-gas-12-hours-2026-12-29.html" },
+  { title: "জামিন নামঞ্জুর, ৮ দিনের রিমান্ড শেষে কারাগারে মাহিয়া মাহি", url: "news-mahiya-mahi-jail-2026-12-29.html" },
+  { title: "কিউবায় যুক্তরাষ্ট্রের হামলা, কড়া জবাবের হুঁশিয়ারি হাভানার", url: "news-cuba-us-attack-2026-12-29.html" },
+  { title: "শেখ হাসিনার ফেরার চেষ্টা ঘিরে ৭ জেলায় সহিংসতায় নিহত ১৪", url: "news-violence-14-dead-2026-12-29.html" },
+  { title: "ভারতীয় হাইকমিশনার দীনেশ ত্রিবেদীকে তলব করল পররাষ্ট্র মন্ত্রণালয়", url: "news-trivedi-summoned-2026-12-29.html" },
   { title: "ফাঁসির ভয়ে পালিয়েছেন শেখ হাসিনা, নেতাকর্মীদের বিষ খাওয়া শুরু হবে", url: "news-rashed-hasina-fansi-2026-12-28.html" },
   { title: "টেকনাফে বিএনপি অফিসে আগুন, তাঁতীদল সভাপতিকে গুলি করে হত্যা", url: "news-teknaf-bnp-office-fire-2026-12-28.html" },
   { title: "কালনা সেতু এলাকায় সংঘর্ষে নিহতের সংখ্যা বেড়ে ৭", url: "news-kalna-bridge-clash-2026-12-28.html" },
